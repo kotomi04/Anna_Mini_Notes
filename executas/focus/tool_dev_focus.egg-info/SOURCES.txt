@@ -1,7 +1,0 @@
-focus_plugin.py
-pyproject.toml
-tool_dev_focus.egg-info/PKG-INFO
-tool_dev_focus.egg-info/SOURCES.txt
-tool_dev_focus.egg-info/dependency_links.txt
-tool_dev_focus.egg-info/entry_points.txt
-tool_dev_focus.egg-info/top_level.txt
