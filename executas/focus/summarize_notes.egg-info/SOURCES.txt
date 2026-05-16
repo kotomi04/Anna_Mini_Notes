@@ -1,0 +1,7 @@
+pyproject.toml
+summarize_notes_plugin.py
+summarize_notes.egg-info/PKG-INFO
+summarize_notes.egg-info/SOURCES.txt
+summarize_notes.egg-info/dependency_links.txt
+summarize_notes.egg-info/entry_points.txt
+summarize_notes.egg-info/top_level.txt

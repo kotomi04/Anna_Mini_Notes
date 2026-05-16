@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "summarize_notes"
+version = "0.1.0"
+description = "Executa for the mini notes Anna App"
+requires-python = ">=3.10"
+
+[project.scripts]
+"summarize_notes" = "summarize_notes_plugin:main"
+
+[tool.setuptools]
+py-modules = ["summarize_notes_plugin"]

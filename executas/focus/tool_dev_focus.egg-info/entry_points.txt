@@ -1,0 +1,2 @@
+[console_scripts]
+tool-dev-focus = focus_plugin:main
