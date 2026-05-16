@@ -1,0 +1,53 @@
+{
+  "schema": 2,
+  "permissions": ["tools.invoke", "storage.read", "storage.write"],
+  "required_executas": [
+    {
+      "tool_id": "summarize_notes",
+      "version": "latest"
+    }
+  ],
+  "optional_executas": [],
+  "system_prompt_addendum":"The user has the Mini Notes app open. This tool provides a summary of the current notes list. When the user asks for a summary, respond with a concise summary of the notes using simple local rules.",
+  "user_message_prefix_template": "[Mini Notes] {user_message}",
+  "tags": ["summary", "notes", "productivity"],
+  "ui": {
+    "bundle": {
+      "format": "static-spa",
+      "entry": "index.html",
+      "external_origins": []
+    },
+    "views": [
+      {
+        "name": "main",
+        "title": "Mini Notes Summary",
+        "default": true,
+        "entry": "index.html",
+        "min_size": { "w": 360, "h": 520 },
+        "default_size": { "w": 480, "h": 640 },
+        "max_size": { "w": 720, "h": 960 },
+        "resizable": true,
+        "movable": true,
+        "single_instance": true,
+        "icon": "icon.svg"
+      }
+    ],
+    "host_api": {
+      "tools": ["summarize_notes"],
+      "storage": ["get", "set"],
+      "window": ["set_title", "ready"]
+    },
+    "csp_overrides": {
+      "img-src": ["'self'", "data:", "blob:"],
+      "font-src": ["'self'", "data:"],
+      "style-src": ["'self'"],
+      "script-src": ["'self'"]
+    },
+    "state_merge": "last_writer_wins"
+  },
+  "dev": {
+    "fixtures": ["fixtures/*.jsonl"],
+    "seed_storage": {},
+    "user_id": 1
+  }
+}
